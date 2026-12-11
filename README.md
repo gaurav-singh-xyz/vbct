@@ -722,7 +722,7 @@ Until a versioned preprint or archived release exists, cite the repository using
 @misc{vbct_prototype,
   author       = {Gaurav Singh},
   title        = {Verify-Before-Commit Transformer: Experimental Research Prototype},
-  year         = {2026},
+  year         = {2027},
   howpublished = {\url{https://github.com/gaurav-singh-xyz/vbct}},
   note         = {Commit: <commit-hash>}
 }
