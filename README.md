@@ -403,7 +403,7 @@ Both the same-width standard Transformer and VBCT used the following shared sett
 | **Head width** | 32 |
 | **Proposal FFN width** | 384 |
 | **Dropout** | 0.1 |
-| **Optimiser** | AdamW |
+| **Optimizer** | AdamW |
 | **Peak learning rate** | $3 \times 10^{-4}$ |
 | **Weight decay** | 0.1 |
 | **Gradient clipping** | 1.0 |
